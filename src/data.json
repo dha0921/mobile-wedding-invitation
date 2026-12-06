@@ -47,13 +47,13 @@
           "tossAccount": ""
         },
         {
-          "name": "장아빠",
+          "name": "안성대",
           "relation": "아버지",
           "bank": "농협",
           "account": "123-45-678901"
         },
         {
-          "name": "이엄마",
+          "name": "이한경",
           "relation": "어머니",
           "bank": "농협",
           "account": "123-45-678901"
@@ -72,13 +72,13 @@
           "tossAccount": ""
         },
         {
-          "name": "황아빠",
+          "name": "이상훈",
           "relation": "아버지",
           "bank": "농협",
           "account": "123-45-678901"
         },
         {
-          "name": "이엄마",
+          "name": "김혜경",
           "relation": "어머니",
           "bank": "농협",
           "account": "123-45-678901"
@@ -96,8 +96,8 @@
   },
   "locationInfo": [
     {
-      "title": "\uD83D\uDCCD 지하철",
-      "desc": "\uD83D\uDC49\uD83C\uDFFB 5·6호선 공덕역 7번 출구 (도보 2분)\n\uD83D\uDC49\uD83C\uDFFB 경의·중앙선, 공항철도 공덕역 10번 출구 (도보 30초)"
+      "title": "\uD83D\uDCCD 감사 인사",
+      "desc": "\uD83D\uDC49\uD83C\uDFFB 저희 두사람, 가족과 조용히 식을 올리려 합니다.\n\uD83D\uDC49\uD83C\uDFFB 따로 모시진 못했지만 소식만은 전하고 싶었습니다."
     },
     {
       "title": "\uD83D\uDCCD 주차안내",
